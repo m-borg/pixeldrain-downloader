@@ -13,7 +13,7 @@ Native macOS Pixeldrain downloader with automatic speed-limit bypass and mirror 
 
 ## Install (macOS 14+ Apple Silicon)
 
-1. Download `Pixeldrain-Downloader-macOS-arm64.zip` from [Releases](../../releases).
+1. Download `pixeldrain-downloader-v1.0.0.zip` from [Releases](../../releases).
 2. Unzip and move `Pixeldrain Downloader.app` to `/Applications/`.
 3. If Gatekeeper blocks the unsigned app, right-click → **Open** (or run `xattr -dr com.apple.quarantine "/Applications/Pixeldrain Downloader.app"`).
 
